@@ -1,0 +1,87 @@
+[
+  {
+    "nationalId": "ID-001",
+    "fullName": "Іван Коваленко",
+    "birthDate": "1995-05-14"
+  },
+  {
+    "nationalId": "ID-002",
+    "fullName": "Олена Сидоренко",
+    "birthDate": "1988-11-23"
+  },
+  {
+    "nationalId": "ID-003",
+    "fullName": "Петро Мельник",
+    "birthDate": "2001-03-10"
+  },
+  {
+    "nationalId": "ID-004",
+    "fullName": "Марія Ткаченко",
+    "birthDate": "1990-07-15"
+  },
+  {
+    "nationalId": "ID-005",
+    "fullName": "Дмитро Кравченко",
+    "birthDate": "1982-09-04"
+  },
+  {
+    "nationalId": "ID-006",
+    "fullName": "Аліна Коваленко",
+    "birthDate": "1995-05-14"
+  },
+  {
+    "nationalId": "ID-007",
+    "fullName": "Богдан Савченко",
+    "birthDate": "2003-01-28"
+  },
+  {
+    "nationalId": "ID-008",
+    "fullName": "Наталія Бондаренко",
+    "birthDate": "1979-04-19"
+  },
+  {
+    "nationalId": "ID-009",
+    "fullName": "Тарас Шевчук",
+    "birthDate": "1998-12-02"
+  },
+  {
+    "nationalId": "ID-010",
+    "fullName": "Катерина Романенко",
+    "birthDate": "1992-06-21"
+  },
+  {
+    "nationalId": "ID-011",
+    "fullName": "Максим Поліщук",
+    "birthDate": "1986-08-11"
+  },
+  {
+    "nationalId": "ID-012",
+    "fullName": "Софія Мороз",
+    "birthDate": "2005-10-05"
+  },
+  {
+    "nationalId": "PAT-999",
+    "fullName": "Віктор Гаврилюк",
+    "birthDate": "1991-02-17"
+  },
+  {
+    "nationalId": "ID-014",
+    "fullName": "Ян",
+    "birthDate": "1994-03-25"
+  },
+  {
+    "nationalId": "ID-015",
+    "fullName": "Андрій Захарченко",
+    "birthDate": "2099-12-31"
+  },
+  {
+    "nationalId": "",
+    "fullName": "Ірина Павленко",
+    "birthDate": null
+  },
+  {
+    "nationalId": "ID-002",
+    "fullName": "Олена Сидоренко (повторний запис)",
+    "birthDate": "1988-11-23"
+  }
+]

@@ -1,7 +1,6 @@
 package ua.clinic.util;
 
 import java.time.LocalDate;
-import java.time.LocalTime;
 
 class ValidationHelper {
 
@@ -20,25 +19,10 @@ class ValidationHelper {
         }
     }
 
-    static void requireNonNegative(double value, String fieldName) {
-        if (value < 0) {
-            throw new IllegalArgumentException(fieldName + " must be non-negative, got: " + value);
-        }
-    }
-
     static void requireNotFutureDate(LocalDate date, String fieldName) {
         requireNotNull(date, fieldName);
         if (date.isAfter(LocalDate.now())) {
             throw new IllegalArgumentException(fieldName + " cannot be in the future, got: " + date);
-        }
-    }
-
-    static void requireValidTimeRange(LocalTime start, LocalTime end) {
-        requireNotNull(start, "startTime");
-        requireNotNull(end, "endTime");
-        if (!end.isAfter(start)) {
-            throw new IllegalArgumentException(
-                    "endTime must be strictly after startTime, got start: " + start + ", end: " + end);
         }
     }
 }

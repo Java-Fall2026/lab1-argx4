@@ -4,6 +4,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import ua.clinic.exception.InvalidDataException;
 import ua.clinic.model.Patient;
+import ua.clinic.util.ClinicUtils;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -70,6 +71,9 @@ public class PatientLoader {
 
         try {
             LocalDate birthDate = LocalDate.parse(dateStr);
+            ClinicUtils.validateNotBlank(nationalId, "nationalId");
+            ClinicUtils.validateNotBlank(fullName, "fullName");
+            ClinicUtils.validateNotFutureDate(birthDate, "birthDate");
             return Patient.of(nationalId, fullName, birthDate);
         } catch (DateTimeParseException e) {
             throw new InvalidDataException(

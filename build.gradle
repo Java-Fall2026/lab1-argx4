@@ -24,13 +24,6 @@ tasks.withType(JavaCompile).configureEach {
 
 tasks.withType(JavaExec).configureEach {
     defaultCharacterEncoding = 'UTF-8'
-}
-
-tasks.withType(JavaCompile).configureEach {
-    options.encoding = 'UTF-8'
-}
-
-tasks.withType(JavaExec).configureEach {
     jvmArgs += [
         '-Dfile.encoding=UTF-8',
         '-Dsun.stdout.encoding=UTF-8',
@@ -42,6 +35,19 @@ tasks.withType(JavaExec).configureEach {
 dependencies {
     implementation     'org.slf4j:slf4j-api:2.0.16'
     runtimeOnly        'ch.qos.logback:logback-classic:1.5.12'
+}
+
+// --- lab6: serialization and validation ---
+ext {
+    jacksonVersion = '2.18.3'
+}
+
+dependencies {
+    implementation "com.fasterxml.jackson.core:jackson-databind:${jacksonVersion}"
+    implementation "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:${jacksonVersion}"
+    implementation "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:${jacksonVersion}"
+    implementation 'org.hibernate.validator:hibernate-validator:8.0.2.Final'
+    runtimeOnly    'org.glassfish.expressly:expressly:5.0.0'
 }
 
 // --- lab3: unit tests ---

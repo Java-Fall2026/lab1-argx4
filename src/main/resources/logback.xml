@@ -6,6 +6,9 @@
         </encoder>
     </appender>
 
+    <logger name="org.hibernate" level="WARN"/>
+    <logger name="org.jboss" level="WARN"/>
+
     <root level="${LOG_LEVEL:-DEBUG}">
         <appender-ref ref="STDOUT"/>
     </root>

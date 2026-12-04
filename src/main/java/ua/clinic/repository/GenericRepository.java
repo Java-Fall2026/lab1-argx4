@@ -139,6 +139,17 @@ public class GenericRepository<T> {
         return storage.size();
     }
 
+    public String extractIdentity(T item) {
+        return extractValidIdentity(item);
+    }
+
+    public boolean containsIdentity(String identity) {
+        if (identity == null || identity.isBlank()) {
+            return false;
+        }
+        return storage.containsKey(identity);
+    }
+
     private String extractValidIdentity(T item) {
         if (item == null) {
             String message = "Item must not be null for " + type.getSimpleName() + " repository";

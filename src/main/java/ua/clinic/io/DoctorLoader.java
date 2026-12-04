@@ -5,6 +5,7 @@ import org.slf4j.LoggerFactory;
 import ua.clinic.exception.InvalidDataException;
 import ua.clinic.model.Doctor;
 import ua.clinic.model.Specialization;
+import ua.clinic.util.ClinicUtils;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -71,6 +72,8 @@ public class DoctorLoader {
             if (specialization.isBlank()) {
                 throw new IllegalArgumentException("specialization must not be blank");
             }
+            ClinicUtils.validateNotBlank(licenseNumber, "licenseNumber");
+            ClinicUtils.validateNotBlank(name, "name");
             Specialization spec = Specialization.valueOf(specialization.toUpperCase());
             return Doctor.of(licenseNumber, name, spec);
         } catch (IllegalArgumentException e) {

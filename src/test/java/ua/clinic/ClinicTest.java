@@ -2,6 +2,7 @@ package ua.clinic;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.io.TempDir;
 import ua.clinic.exception.InvalidDataException;
 import ua.clinic.io.DoctorLoader;
 import ua.clinic.io.PatientLoader;
@@ -24,6 +25,9 @@ import static org.junit.jupiter.api.Assertions.*;
 
 @DisplayName("Medical Clinic — Lab 3 Tests")
 class ClinicTest {
+
+    @TempDir
+    Path tempDir;
 
     @Test
     @DisplayName("Patient is created with valid data")
@@ -141,26 +145,22 @@ class ClinicTest {
     @Test
     @DisplayName("PatientLoader skips invalid lines and loads valid ones")
     void patientLoaderSkipsInvalidLines() throws IOException {
-        Path tempFile = Files.createTempFile("patients_test", ".csv");
-        try {
-            Files.writeString(tempFile,
-                    "nationalId,fullName,birthDate\n" +
-                    "ID-001,Valid Patient,2000-01-15\n" +
-                    ",Missing Id,2000-01-15\n" +
-                    "ID-003,Future Date,2099-12-31\n" +
-                    "ID-004,Another Valid,1985-06-10\n"
-            );
-            List<Patient> patients = PatientLoader.loadFromCsv(tempFile);
-            assertEquals(2, patients.size(), "Only 2 valid patients should be loaded");
-        } finally {
-            Files.deleteIfExists(tempFile);
-        }
+        Path tempFile = tempDir.resolve("patients_test.csv");
+        Files.writeString(tempFile,
+                "nationalId,fullName,birthDate\n" +
+                "ID-001,Valid Patient,2000-01-15\n" +
+                ",Missing Id,2000-01-15\n" +
+                "ID-003,Future Date,2099-12-31\n" +
+                "ID-004,Another Valid,1985-06-10\n"
+        );
+        List<Patient> patients = PatientLoader.loadFromCsv(tempFile);
+        assertEquals(2, patients.size(), "Only 2 valid patients should be loaded");
     }
 
     @Test
     @DisplayName("PatientLoader returns empty list for missing file")
     void patientLoaderReturnsEmptyForMissingFile() {
-        List<Patient> result = PatientLoader.loadFromCsv(Path.of("no/such/file.csv"));
+        List<Patient> result = PatientLoader.loadFromCsv(tempDir.resolve("missing.csv"));
         assertTrue(result.isEmpty());
     }
 }

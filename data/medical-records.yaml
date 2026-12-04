@@ -1,0 +1,288 @@
+- recordId: "REC-101"
+  appointment:
+    patient:
+      nationalId: "ID-001"
+      fullName: "Іван Коваленко"
+      birthDate: "1995-05-14"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-02"
+    startTime: "09:00:00"
+    endTime: "09:30:00"
+    status: "COMPLETED"
+  diagnosis: "Аритмія легкого ступеня"
+  treatmentCost: 450.25
+
+- recordId: "REC-102"
+  appointment:
+    patient:
+      nationalId: "ID-002"
+      fullName: "Олена Сидоренко"
+      birthDate: "1988-11-23"
+    doctor:
+      licenseNumber: "DOC-102"
+      name: "Михайло Ковальчук"
+      specialization: "NEUROLOGY"
+    appointmentDate: "2026-11-03"
+    startTime: "10:00:00"
+    endTime: "10:40:00"
+    status: "COMPLETED"
+  diagnosis: "Мігрень хронічна"
+  treatmentCost: 780.00
+
+- recordId: "REC-103"
+  appointment:
+    patient:
+      nationalId: "ID-003"
+      fullName: "Петро Мельник"
+      birthDate: "2001-03-10"
+    doctor:
+      licenseNumber: "DOC-107"
+      name: "Віктор Олійник"
+      specialization: "DENTISTRY"
+    appointmentDate: "2026-11-04"
+    startTime: "11:00:00"
+    endTime: "11:45:00"
+    status: "COMPLETED"
+  diagnosis: "Профілактичний стоматологічний огляд"
+  treatmentCost: 320.00
+
+- recordId: "REC-104"
+  appointment:
+    patient:
+      nationalId: "ID-004"
+      fullName: "Марія Ткаченко"
+      birthDate: "1990-07-15"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-05"
+    startTime: "09:30:00"
+    endTime: "10:15:00"
+    status: "COMPLETED"
+  diagnosis: "Гіпертонія першого ступеня"
+  treatmentCost: 620.50
+
+- recordId: "REC-105"
+  appointment:
+    patient:
+      nationalId: "ID-005"
+      fullName: "Дмитро Кравченко"
+      birthDate: "1982-09-04"
+    doctor:
+      licenseNumber: "DOC-102"
+      name: "Михайло Ковальчук"
+      specialization: "NEUROLOGY"
+    appointmentDate: "2026-11-06"
+    startTime: "12:00:00"
+    endTime: "12:45:00"
+    status: "COMPLETED"
+  diagnosis: "Невралгія трійчастого нерва"
+  treatmentCost: 920.40
+
+- recordId: "REC-106"
+  appointment:
+    patient:
+      nationalId: "ID-006"
+      fullName: "Аліна Коваленко"
+      birthDate: "1995-05-14"
+    doctor:
+      licenseNumber: "DOC-103"
+      name: "Наталія Лисенко"
+      specialization: "PEDIATRICS"
+    appointmentDate: "2026-11-07"
+    startTime: "13:00:00"
+    endTime: "13:30:00"
+    status: "COMPLETED"
+  diagnosis: "Планова консультація та вакцинація"
+  treatmentCost: 410.00
+
+- recordId: "REC-107"
+  appointment:
+    patient:
+      nationalId: "ID-007"
+      fullName: "Богдан Савченко"
+      birthDate: "2003-01-28"
+    doctor:
+      licenseNumber: "DOC-107"
+      name: "Віктор Олійник"
+      specialization: "DENTISTRY"
+    appointmentDate: "2026-11-08"
+    startTime: "14:00:00"
+    endTime: "14:50:00"
+    status: "COMPLETED"
+  diagnosis: "Лікування глибокого карієсу"
+  treatmentCost: 890.75
+
+- recordId: "REC-108"
+  appointment:
+    patient:
+      nationalId: "ID-008"
+      fullName: "Наталія Бондаренко"
+      birthDate: "1979-04-19"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-09"
+    startTime: "15:00:00"
+    endTime: "15:40:00"
+    status: "COMPLETED"
+  diagnosis: "Електрокардіографія та контрольний огляд"
+  treatmentCost: 540.00
+
+- recordId: "REC-109"
+  appointment:
+    patient:
+      nationalId: "ID-009"
+      fullName: "Тарас Шевчук"
+      birthDate: "1998-12-02"
+    doctor:
+      licenseNumber: "DOC-102"
+      name: "Михайло Ковальчук"
+      specialization: "NEUROLOGY"
+    appointmentDate: "2026-11-10"
+    startTime: "16:00:00"
+    endTime: "16:30:00"
+    status: "COMPLETED"
+  diagnosis: "Остеохондроз шийного відділу"
+  treatmentCost: 670.00
+
+- recordId: "REC-110"
+  appointment:
+    patient:
+      nationalId: "ID-010"
+      fullName: "Катерина Романенко"
+      birthDate: "1992-06-21"
+    doctor:
+      licenseNumber: "DOC-107"
+      name: "Віктор Олійник"
+      specialization: "DENTISTRY"
+    appointmentDate: "2026-11-11"
+    startTime: "09:00:00"
+    endTime: "09:45:00"
+    status: "COMPLETED"
+  diagnosis: "Професійна гігієна порожнини рота"
+  treatmentCost: 1100.00
+
+- recordId: "REC-111"
+  appointment:
+    patient:
+      nationalId: "ID-011"
+      fullName: "Максим Поліщук"
+      birthDate: "1986-08-11"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-12"
+    startTime: "11:00:00"
+    endTime: "11:30:00"
+    status: "COMPLETED"
+  diagnosis: "Синусова тахікардія"
+  treatmentCost: 515.60
+
+- recordId: "REC-112"
+  appointment:
+    patient:
+      nationalId: "ID-012"
+      fullName: "Софія Мороз"
+      birthDate: "2005-10-05"
+    doctor:
+      licenseNumber: "DOC-103"
+      name: "Наталія Лисенко"
+      specialization: "PEDIATRICS"
+    appointmentDate: "2026-11-13"
+    startTime: "12:30:00"
+    endTime: "13:00:00"
+    status: "COMPLETED"
+  diagnosis: "Сезонний риніт легкого перебігу"
+  treatmentCost: 295.00
+
+- recordId: "REC-113"
+  appointment:
+    patient:
+      nationalId: "ID-001"
+      fullName: "Іван Коваленко"
+      birthDate: "1995-05-14"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-14"
+    startTime: "10:00:00"
+    endTime: "10:30:00"
+    status: "COMPLETED"
+  diagnosis: "Повторна консультація кардіолога"
+  treatmentCost: -150.00
+
+- recordId: "REC-114"
+  appointment:
+    patient:
+      nationalId: "ID-003"
+      fullName: "Петро Мельник"
+      birthDate: "2001-03-10"
+    doctor:
+      licenseNumber: "DOC-107"
+      name: "Віктор Олійник"
+      specialization: "DENTISTRY"
+    appointmentDate: "2026-11-15"
+    startTime: "11:00:00"
+    endTime: "11:30:00"
+    status: "COMPLETED"
+  diagnosis: "Пломбування зуба"
+  treatmentCost: 120.00
+
+- recordId: "REC-115"
+  appointment:
+    patient:
+      nationalId: "ID-004"
+      fullName: "Марія Ткаченко"
+      birthDate: "1990-07-15"
+    doctor:
+      licenseNumber: "DOC-102"
+      name: "Михайло Ковальчук"
+      specialization: "NEUROLOGY"
+    appointmentDate: "2026-11-16"
+    startTime: "13:00:00"
+    endTime: "13:30:00"
+    status: "COMPLETED"
+  diagnosis: "ГР"
+  treatmentCost: 150000.00
+
+- recordId: "BAD-REC"
+  appointment:
+    patient:
+      nationalId: "ID-005"
+      fullName: "Дмитро Кравченко"
+      birthDate: "1982-09-04"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-17"
+    startTime: "15:00:00"
+    endTime: "14:30:00"
+    status: "COMPLETED"
+  diagnosis: "Консультація кардіолога"
+  treatmentCost: 500.00
+
+- recordId: "REC-101"
+  appointment:
+    patient:
+      nationalId: "ID-001"
+      fullName: "Іван Коваленко"
+      birthDate: "1995-05-14"
+    doctor:
+      licenseNumber: "DOC-101"
+      name: "Олена Петрівна"
+      specialization: "CARDIOLOGY"
+    appointmentDate: "2026-11-18"
+    startTime: "16:00:00"
+    endTime: "16:30:00"
+    status: "COMPLETED"
+  diagnosis: "Дублікат медичного запису REC-101"
+  treatmentCost: 480.00

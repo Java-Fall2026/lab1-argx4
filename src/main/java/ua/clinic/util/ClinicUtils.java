@@ -7,7 +7,6 @@ import ua.clinic.model.Specialization;
 
 import java.time.Duration;
 import java.time.LocalDate;
-import java.time.LocalTime;
 import java.time.Period;
 
 public class ClinicUtils {
@@ -23,16 +22,8 @@ public class ClinicUtils {
         ValidationHelper.requireNotBlank(value, fieldName);
     }
 
-    public static void validateNonNegative(double value, String fieldName) {
-        ValidationHelper.requireNonNegative(value, fieldName);
-    }
-
     public static void validateNotFutureDate(LocalDate date, String fieldName) {
         ValidationHelper.requireNotFutureDate(date, fieldName);
-    }
-
-    public static void validateTimeRange(LocalTime start, LocalTime end) {
-        ValidationHelper.requireValidTimeRange(start, end);
     }
 
     public static String normalizeString(String value) {
